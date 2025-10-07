@@ -1,0 +1,86 @@
+- baseInfo:
+    api_name: 获取商品列表
+    url: /coupApply/cms/goodsList
+    method: get
+    headers:
+      ${get_headers(data)}
+  testCase:
+    - case_name: 获取商品列表
+      params:
+        msgType: getHandsetListOfCust
+        page: 1
+        size: 20
+      validation:
+        - eq: {'error_code':'0000'}
+        - code: 200
+      extract_list:
+        good_ids: '"goodsId":\s*"(\d+)"'
+- baseInfo:
+    api_name: 获取商品详情内容
+    url: /coupApply/cms/productDetail
+    method: post
+    headers:
+      ${get_headers(json)}
+  testCase:
+    - case_name: 获取商品详情
+      json:
+        pro_id: ${get_extract_data(good_ids,1)}
+        page: 1
+        size: 20
+      validation:
+        - eq: {'error_code':'0000'}
+        - code: 200
+- baseInfo:
+    api_name: 提交订单
+    url: /coupApply/cms/placeAnOrder
+    method: post
+    headers:
+      ${get_headers(json)}
+  testCase:
+    - case_name: 商品提交订单
+      json:
+        goods_id: ${get_extract_data(good_ids,1)}
+        number: 2
+        propertyChildIds: '2:9'
+        inviter_id: 127839112
+        price: '128'
+        freight_insurance: '0.00'
+        discount_code: 002399
+        consignee_info:
+          name: 张三
+          phone: 13800000000
+          address: 北京市海淀区西三环北路 74 号院 4 栋 3 单元 1008
+      validation:
+        - eq: {'message':'提交订单成功'}
+        - code: 200
+      extract:
+        orderNum: $.orderNumber
+        user_id: $.userId
+- baseInfo:
+    api_name: 订单支付
+    url: /coupApply/cms/orderPay
+    method: post
+    headers:
+      ${get_headers(json)}
+  testCase:
+    - case_name: 订单支付
+      json:
+        orderNumber: ${get_extract_data(orderNum)}
+        userId: ${get_extract_data(user_id)}
+      validation:
+        - eq: {'message':'订单支付成功'}
+        - code: 200
+- baseInfo:
+    api_name: 校验订单状态
+    url: /coupApply/cms/checkOrderStatus
+    method: post
+    headers:
+      ${get_headers(json)}
+  testCase:
+    - case_name: 校验商品订单状态
+      json:
+        orderNumber: ${get_extract_data(orderNum)}
+        timeStamp: 123456
+      validation:
+        - eq: {'status':'0'}
+        - code: 200

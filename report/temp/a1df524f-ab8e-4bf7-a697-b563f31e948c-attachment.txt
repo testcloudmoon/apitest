@@ -1,0 +1,15 @@
+INFO     unit_tools.log_util.recordlog:conftest.py:7 ---------------接口测试开始---------------
+INFO     unit_tools.log_util.recordlog:sendrequests.py:85 接口名称：货主下单
+INFO     unit_tools.log_util.recordlog:sendrequests.py:86 请求地址：http://127.0.0.1:8787/api/order/customer/orderPlan/create
+INFO     unit_tools.log_util.recordlog:sendrequests.py:87 请求方式：POST
+INFO     unit_tools.log_util.recordlog:sendrequests.py:89 请求头：{'Content-Type': 'application/json;charset=UTF-8'}
+INFO     unit_tools.log_util.recordlog:sendrequests.py:90 测试用例名：货主下订单成功
+INFO     unit_tools.log_util.recordlog:sendrequests.py:91 cookies值：{'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc1ODUxNjk3NSwianRpIjoiZjNlMjZmZmUtZGQ0Yy00ZGEwLTk0OWUtMDhmYTkyOTg3MzI1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc1ODUxNjk3NSwiZXhwIjoxNzU4NTE3ODc1fQ.9iG4LaP0vuI4XCElUQNMPM6RQ35xL2OtP_o7T-gCgNY'}
+INFO     unit_tools.log_util.recordlog:sendrequests.py:101 参数类型：json
+INFO     unit_tools.log_util.recordlog:sendrequests.py:106 请求参数：{"orderInfo": {"template": "define", "urgentType": 2, "cusName": "总仓", "orderType": 1, "charter": 2, "planType": 1, "transStartTime": "2023-07-14 10:37:02", "transEndTime": "2023-07-16 10:38:58", "orderMark": "货主下单", "cusId": "1661242770195464193"}, "orderCapacityList": [{"materialCategoryId": "1676511586856882178", "materialCategory": "粮食", "materialName": "小麦", "materialUnit": "KG", "materialUnitId": "1660891402561581058", "settlementUnit": "KG", "syncMaterialId": "4", "billingWeightCoe": null, "billingVolumeCoe": null, "sendWeightCoe": null, "sendVolumeCoe": null, "materialSpecList": null, "materialId": "1661349087048306690", "sendCusId": "1661663745663741954", "sendCusName": "码头尖庄仓", "receiveCusId": "1661624733406285825", "receiveCusName": "502 车间", "sendAdrId": "1674617286107828226", "sendAdrName": "长宁县五谷粮食购销有限责任公司", "sendPoiId": "1674615819826425857", "sendAdrDetail": null, "receiveAdrId": "1674208708683337730", "receiveAdrName": "五区一区", "receivePoiId": "1674208399908237313", "receiveAdrDetail": "五区一区", "materialSpecId": "1661349088147214337", "specName": "1", "materialNum": 100, "materialSpecUnit": "KG", "remark": "原粮"}], "orderVehicleList": [], "orderBoxList": []}
+INFO     unit_tools.log_util.recordlog:apiutils_single.py:218 接口实际返回结果：{"code":20000,"data":true,"message":"操作成功","orderNo":"DD20250922125605025"}
+
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:43 状态码断言成功：接口实际返回状态码 200 == 200
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:113 相等断言成功：接口实际结果 {'message': '操作成功'} == 预期结果：{'message': '操作成功'}
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:234 测试成功！
+INFO     unit_tools.log_util.recordlog:conftest.py:9 ---------------接口测试结束---------------

@@ -1,0 +1,15 @@
+- baseInfo:
+    api_name: 获取物料信息
+    url: /api/order/customer/orderPlan/getMaterial
+    method: get
+    headers:
+      ${get_headers(data)}
+    cookies:
+      ${get_extract_data(Cookie)}
+  testCase:
+     - case_name: 获取物料信息
+       validation:
+         - code: '200'
+         - eq: {'message':'操作成功'}
+       extract_list:
+         materIds: $.material[*]

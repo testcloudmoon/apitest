@@ -1,0 +1,15 @@
+INFO     unit_tools.log_util.recordlog:conftest.py:7 ---------------接口测试开始---------------
+INFO     unit_tools.log_util.recordlog:sendrequests.py:85 接口名称：订单支付
+INFO     unit_tools.log_util.recordlog:sendrequests.py:86 请求地址：http://127.0.0.1:8787/coupApply/cms/orderPay
+INFO     unit_tools.log_util.recordlog:sendrequests.py:87 请求方式：POST
+INFO     unit_tools.log_util.recordlog:sendrequests.py:89 请求头：{'Content-Type': 'application/json;charset=UTF-8'}
+INFO     unit_tools.log_util.recordlog:sendrequests.py:90 测试用例名：订单支付
+INFO     unit_tools.log_util.recordlog:sendrequests.py:91 cookies值：None
+INFO     unit_tools.log_util.recordlog:sendrequests.py:101 参数类型：json
+INFO     unit_tools.log_util.recordlog:sendrequests.py:106 请求参数：{"orderNumber": "711448181384438408815", "userId": "6670861095698188270"}
+INFO     unit_tools.log_util.recordlog:apiutils.py:215 接口实际返回结果：{"createTime":"2025-09-22 12:56:15","error":"","error_code":"0000","message":"订单支付成功","translate_language":"zh-CN"}
+
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:113 相等断言成功：接口实际结果 {'message': '订单支付成功'} == 预期结果：{'message': '订单支付成功'}
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:43 状态码断言成功：接口实际返回状态码 200 == 200
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:234 测试成功！
+INFO     unit_tools.log_util.recordlog:conftest.py:9 ---------------接口测试结束---------------

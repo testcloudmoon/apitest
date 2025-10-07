@@ -1,0 +1,26 @@
+<environment>   <!-- 根节点-这是一段注释 -->
+    <parameter>     <!-- 子节点 -->
+        <key>system</key>
+        <value>Windows 11</value>
+    </parameter>
+    <parameter>
+        <key>Python version</key>
+        <value>python 3.12.3</value>
+    </parameter>
+    <parameter>
+        <key>allure version</key>
+        <value>allure-pytest 2.13.5</value>
+    </parameter>
+    <parameter>
+        <key>项目名</key>
+        <value>某某XXXX某某</value>
+    </parameter>
+    <parameter>
+        <key>执行者</key>
+        <value>XXXX</value>
+    </parameter>
+    <parameter>
+        <key>日期</key>
+        <value>XXXX</value>
+    </parameter>
+</environment>

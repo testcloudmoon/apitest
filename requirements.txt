@@ -1,0 +1,15 @@
+allure-pytest==2.12.0
+allure_python_commons==2.12.0
+colorlog==6.9.0
+jsonpath==0.82.2
+numpy==1.26.4
+openpyxl==3.1.4
+Pillow==11.3.0
+PyMySQL==1.1.1
+pytest==7.4.4
+pytest-xdist==3.6.1
+pytesseract==0.3.13
+pyxnat==1.6.3
+PyYAML==6.0.2
+Requests==2.32.3
+selenium==4.21.0

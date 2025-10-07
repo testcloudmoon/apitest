@@ -1,0 +1,15 @@
+- baseInfo:
+    api_name: 获取商品详情
+    url: /coupApply/cms/productDetail
+    method: post
+    headers:
+      ${get_headers(json)}
+  testCase:
+     - case_name: 获取商品详情
+       json:
+         pro_id: ${get_extract_data(goodIds,0)}
+         page: 1
+         size: 20
+       validation:
+         - code: 200
+         - eq: {'error_code':'0000'}

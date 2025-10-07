@@ -1,0 +1,13 @@
+INFO     unit_tools.log_util.recordlog:conftest.py:7 ---------------接口测试开始---------------
+INFO     unit_tools.log_util.recordlog:sendrequests.py:85 接口名称：获取物料信息
+INFO     unit_tools.log_util.recordlog:sendrequests.py:86 请求地址：http://127.0.0.1:8787/api/order/customer/orderPlan/getMaterial
+INFO     unit_tools.log_util.recordlog:sendrequests.py:87 请求方式：GET
+INFO     unit_tools.log_util.recordlog:sendrequests.py:89 请求头：{'Content-Type': 'application/x-www-formurlencoded;charset=UTF-8'}
+INFO     unit_tools.log_util.recordlog:sendrequests.py:90 测试用例名：获取物料信息
+INFO     unit_tools.log_util.recordlog:sendrequests.py:91 cookies值：{'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc1ODUxNjk3NSwianRpIjoiZjNlMjZmZmUtZGQ0Yy00ZGEwLTk0OWUtMDhmYTkyOTg3MzI1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc1ODUxNjk3NSwiZXhwIjoxNzU4NTE3ODc1fQ.9iG4LaP0vuI4XCElUQNMPM6RQ35xL2OtP_o7T-gCgNY'}
+INFO     unit_tools.log_util.recordlog:apiutils_single.py:218 接口实际返回结果：{"code":20000,"data":true,"material":["1676511586856882178","1676511586856882134","1676511524756882178","1676590766856882178","1676511586812182178"],"message":"操作成功"}
+
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:43 状态码断言成功：接口实际返回状态码 200 == 200
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:113 相等断言成功：接口实际结果 {'message': '操作成功'} == 预期结果：{'message': '操作成功'}
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:234 测试成功！
+INFO     unit_tools.log_util.recordlog:conftest.py:9 ---------------接口测试结束---------------

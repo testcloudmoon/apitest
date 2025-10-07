@@ -1,0 +1,15 @@
+INFO     unit_tools.log_util.recordlog:conftest.py:7 ---------------接口测试开始---------------
+INFO     unit_tools.log_util.recordlog:sendrequests.py:85 接口名称：用户修改
+INFO     unit_tools.log_util.recordlog:sendrequests.py:86 请求地址：http://127.0.0.1:8787/dar/user/updateUser
+INFO     unit_tools.log_util.recordlog:sendrequests.py:87 请求方式：POST
+INFO     unit_tools.log_util.recordlog:sendrequests.py:89 请求头：None
+INFO     unit_tools.log_util.recordlog:sendrequests.py:90 测试用例名：用户新增正常校验
+INFO     unit_tools.log_util.recordlog:sendrequests.py:91 cookies值：None
+INFO     unit_tools.log_util.recordlog:sendrequests.py:101 参数类型：data
+INFO     unit_tools.log_util.recordlog:sendrequests.py:106 请求参数：{"username": "testadduser", "password": "tset6789#$123", "role_id": 89588181111112343, "dates": "2023-12-31", "phone": 13800000000}
+INFO     unit_tools.log_util.recordlog:apiutils_single.py:218 接口实际返回结果：{"error_code":null,"msg":"更新成功","msg_code":200}
+
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:43 状态码断言成功：接口实际返回状态码 200 == 200
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:113 相等断言成功：接口实际结果 {'msg': '更新成功'} == 预期结果：{'msg': '更新成功'}
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:234 测试成功！
+INFO     unit_tools.log_util.recordlog:conftest.py:9 ---------------接口测试结束---------------

@@ -1,0 +1,28 @@
+- baseInfo:
+    api_name: 用户新增
+    url: /dar/user/addUser
+    method: post
+  testCase:
+    - case_name: 用户新增正常校验
+      data:
+        username: testadduser
+        password: tset6789890
+        role_id: 123456789
+        dates: '2000-12-31'
+        phone: 13800000000
+        token: ${get_extract_data(token)}
+      validation:
+        - code: 200
+        - eq: {"msg":"新增成功"}
+#        - db: select * from ecs_users where user_name='admin123'
+    - case_name: 用户新增失败校验
+      data:
+        username: testadduser
+        password: tset6789890
+        role_id: 123456789
+        dates: '2000-12-31'
+        phone: 13800000000
+        token: 1234567
+      validation:
+        - code: 200
+        - eq: { "msg": "新增失败，参数缺失或token失效" }

@@ -1,0 +1,23 @@
+- baseInfo:
+    api_name: 用户查询
+    url: /dar/user/queryUser
+    method: post
+  testCase:
+    - case_name: 用户有效查询
+      data:
+        user_id: 123839387391912
+      validation:
+        - code: 200
+        - eq: {"msg":"查询成功!"}
+    - case_name: 用户id不存在查询校验
+      data:
+        user_id: 12233
+      validation:
+        - code: 200
+        - contain: { "msg": "查询失败" }
+    - case_name: 用户id为空查询校验
+      data:
+        user_id:
+      validation:
+        - code: 200
+        - contain: { "msg": "查询失败" }

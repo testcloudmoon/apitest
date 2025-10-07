@@ -1,0 +1,23 @@
+- baseInfo:
+    api_name: 用户修改
+    url: /dar/user/updateUser
+    method: post
+  testCase:
+    - case_name: 用户新增正常校验
+      data:
+        username: testadduser
+        password: tset6789#$123
+        role_id: 89588181111112343
+        dates: '2023-12-31'
+        phone: 13800000000
+      validation:
+        - code: 200
+        - eq: {"msg":"更新成功"}
+    - case_name: 用户修改失败校验
+      data:
+        username: testadduser
+        password: tset6789#$123
+        role_id: 89588181111112343
+      validation:
+        - code: 200
+        - eq: { "msg": "更新失败" }

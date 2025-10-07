@@ -1,0 +1,17 @@
+- baseInfo:
+    api_name: 获取商品列表
+    url: /coupApply/cms/goodsList
+    method: get
+#    headers:
+#      ${get_headers(data)}
+  testCase:
+     - case_name: 获取商品列表
+       params:
+         msgType: getHandsetListOfCust
+         page: 1
+         size: 20
+       validation:
+         - code: 200
+         - eq: {'error_code':'0000'}
+       extract_list:
+         goodIds: '"goodsId":\s*"(\d+)"'

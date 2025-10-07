@@ -1,0 +1,17 @@
+INFO     unit_tools.log_util.recordlog:conftest.py:7 ---------------接口测试开始---------------
+INFO     unit_tools.log_util.recordlog:sendrequests.py:85 接口名称：用户登录
+INFO     unit_tools.log_util.recordlog:sendrequests.py:86 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO     unit_tools.log_util.recordlog:sendrequests.py:87 请求方式：POST
+INFO     unit_tools.log_util.recordlog:sendrequests.py:89 请求头：None
+INFO     unit_tools.log_util.recordlog:sendrequests.py:90 测试用例名：用户正常登录校验
+INFO     unit_tools.log_util.recordlog:sendrequests.py:91 cookies值：None
+INFO     unit_tools.log_util.recordlog:sendrequests.py:101 参数类型：data
+INFO     unit_tools.log_util.recordlog:sendrequests.py:106 请求参数：{"user_name": "test01", "passwd": "admin123"}
+INFO     unit_tools.log_util.recordlog:apiutils_single.py:218 接口实际返回结果：{"error_code":null,"msg":"登录成功","msg_code":200,"orgId":"6140913758128971280","token":"eb77ddF335ADf85EE5843BfddE15c","userId":"6670861095698188270"}
+
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:43 状态码断言成功：接口实际返回状态码 200 == 200
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:80 包含模式断言成功：预期结果【登录成功】存在实际结果【登录成功】中
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:113 相等断言成功：接口实际结果 {'msg': '登录成功'} == 预期结果：{'msg': '登录成功'}
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:150 不相等断言成功：接口实际结果 {'msg': '登录成功'} != 预期结果：{'msg': '登录成功119'}
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:234 测试成功！
+INFO     unit_tools.log_util.recordlog:conftest.py:9 ---------------接口测试结束---------------

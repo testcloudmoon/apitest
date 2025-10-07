@@ -1,0 +1,11 @@
+- baseInfo:
+    api_name: 文件上传接口
+    url: /dar/user/upload
+    method: post
+  testCase:
+    - case_name: 文件正常上传
+      files:
+        file: ./data/login.yaml
+      validation:
+        - code: 200
+        - eq: {"msg":"删除成功!"}

@@ -1,0 +1,23 @@
+- baseInfo:
+    api_name: 用户删除
+    url: /dar/user/deleteUser
+    method: post
+  testCase:
+    - case_name: 用户有效删除
+      data:
+        user_id: 123839387391912
+      validation:
+        - code: 200
+        - eq: {"msg":"删除成功!"}
+    - case_name: 用户id不存在删除校验
+      data:
+        user_id: 111123
+      validation:
+        - code: 200
+        - contain: { "msg": "删除失败" }
+    - case_name: 用户id为空删除校验
+      data:
+        user_id:
+      validation:
+        - code: 200
+        - contain: { "msg": "删除失败" }

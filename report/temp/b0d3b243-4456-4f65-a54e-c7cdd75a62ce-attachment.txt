@@ -1,0 +1,15 @@
+INFO     unit_tools.log_util.recordlog:conftest.py:7 ---------------接口测试开始---------------
+INFO     unit_tools.log_util.recordlog:sendrequests.py:85 接口名称：提交订单
+INFO     unit_tools.log_util.recordlog:sendrequests.py:86 请求地址：http://127.0.0.1:8787/coupApply/cms/placeAnOrder
+INFO     unit_tools.log_util.recordlog:sendrequests.py:87 请求方式：POST
+INFO     unit_tools.log_util.recordlog:sendrequests.py:89 请求头：{'Content-Type': 'application/json;charset=UTF-8'}
+INFO     unit_tools.log_util.recordlog:sendrequests.py:90 测试用例名：商品提交订单
+INFO     unit_tools.log_util.recordlog:sendrequests.py:91 cookies值：None
+INFO     unit_tools.log_util.recordlog:sendrequests.py:101 参数类型：json
+INFO     unit_tools.log_util.recordlog:sendrequests.py:106 请求参数：{"goods_id": "18382788819", "number": 2, "propertyChildIds": "2:9", "inviter_id": 127839112, "price": "128", "freight_insurance": "0.00", "discount_code": "002399", "consignee_info": {"name": "张三", "phone": 13800000000, "address": "北京市海淀区西三环北路 74 号院 4 栋 3 单元 1008"}}
+INFO     unit_tools.log_util.recordlog:apiutils.py:215 接口实际返回结果：{"crateTime":"2025-09-22 12:56:15","error":"","error_code":"0000","message":"提交订单成功","orderNumber":"711448181384438408815","translate_language":"zh-CN","userId":"6670861095698188270"}
+
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:113 相等断言成功：接口实际结果 {'message': '提交订单成功'} == 预期结果：{'message': '提交订单成功'}
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:43 状态码断言成功：接口实际返回状态码 200 == 200
+INFO     unit_tools.log_util.recordlog:assertion_utils.py:234 测试成功！
+INFO     unit_tools.log_util.recordlog:conftest.py:9 ---------------接口测试结束---------------

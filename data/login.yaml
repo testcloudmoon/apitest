@@ -1,0 +1,17 @@
+- baseInfo:
+    api_name: 用户登录
+    url: /dar/user/login
+    method: post
+  testCase:
+    - case_name: 用户正常登录校验
+      data:
+        user_name: test01
+        passwd: admin123
+      validation:
+        - eq: {'msg':'登录成功'}
+        - code: 200
+        - contain: {'msg':'登录成功'}
+        - ne: {'msg':'登录成功123'}
+      extract:
+#        token: '"msg_code":(\d*)'
+        token: $.token
